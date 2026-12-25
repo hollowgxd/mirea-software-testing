@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="ru"><meta charset="utf-8"><title>Корзина | учебная модель</title>
+<style>body{background:#edf1f3;color:#193446;font:18px Arial;margin:28px}main{max-width:780px;padding:26px;margin:auto;background:white;border-radius:12px}
+h1{font-size:25px}p{line-height:1.55}small{display:block;color:#9c4a12;font-weight:bold;letter-spacing:1px}button{border:none;background:#105d64;color:white;cursor:pointer;font:16px Arial;border-radius:6px;padding:11px 17px;margin:3px}aside{background:#edf4f6;padding:14px 18px;margin:14px 0}strong{font-size:21px}</style>
+<main><small id="case"></small><h1>Книжный магазин · гостевая корзина</h1>
+<p>М. Булгаков — «Мастер и Маргарита»<br>Цена экземпляра: 500 ₽</p>
+<button id="add">Добавить в корзину</button><button id="plus">+1 экземпляр</button><button id="remove">Удалить</button>
+<aside id="state"></aside><button id="order">Перейти к оформлению</button><p id="msg"></p>
+<script>
+const mode=new URLSearchParams(location.search).get("case")||"0";
+const el=id=>document.getElementById(id);
+el('case').textContent="УЧЕБНАЯ МОДЕЛЬ · "+(mode==="0"?"КОНТРОЛЬ":"BUG-00"+mode);
+let count=0,display=0;
+function draw(){
+ const price=mode==="1"?0:500*count;
+ el('state').innerHTML='Счётчик корзины: '+display+' · Количество в строке: '+count+'<br><strong>Итого: '+price+' ₽</strong>';
+ el('order').disabled=!count && mode!=='3';
+ el('msg').textContent=count?'Товар в корзине':'Корзина пуста';
+}
+el('add').onclick=()=>{display=++count;draw()};
+el('plus').onclick=()=>{++count;if(mode!=='2')display=count;draw()};
+el('remove').onclick=()=>{count=display=0;draw()};
+el('order').onclick=()=>{el('msg').textContent='Шаг 1. Укажите адрес доставки'};
+draw();
+</script></main></html>

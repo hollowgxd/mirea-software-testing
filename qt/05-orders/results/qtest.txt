@@ -1,0 +1,10 @@
+********* Start testing of TestOrderService *********
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20260810), arch unknown
+PASS   : TestOrderService::initTestCase()
+PASS   : TestOrderService::saveSuccess()
+PASS   : TestOrderService::saveFailure()
+PASS   : TestOrderService::readExisting()
+PASS   : TestOrderService::readAbsent()
+PASS   : TestOrderService::cleanupTestCase()
+Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 0ms
+********* Finished testing of TestOrderService *********

@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+cachedir: .pytest_cache
+rootdir: .
+collecting ... collected 9 items
+
+test_order_service.py::test_success[cart] PASSED                         [ 11%]
+test_order_service.py::test_success[empty] PASSED                        [ 22%]
+test_order_service.py::test_success[decimal] PASSED                      [ 33%]
+test_order_service.py::test_success[nested] PASSED                       [ 44%]
+test_order_service.py::test_rejected PASSED                              [ 55%]
+test_order_service.py::test_storage_unavailable PASSED                   [ 66%]
+test_order_service.py::test_read[missing] PASSED                         [ 77%]
+test_order_service.py::test_read[present] PASSED                         [ 88%]
+test_order_service.py::test_notify_error_does_not_repeat_save PASSED     [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name               Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------
+order_service.py      11      0      2      0   100%
+--------------------------------------------------------------
+TOTAL                 11      0      2      0   100%
+============================== 9 passed in 0.10s ===============================

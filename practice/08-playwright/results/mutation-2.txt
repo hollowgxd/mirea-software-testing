@@ -1,0 +1,32 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+__________________________ test_boundaries[variant-1] __________________________
+tests/test_todos.py:128: in test_boundaries
+    expect(ui.alert).to_have_text("Название не длиннее 100 символов")
+E   AssertionError: Locator expected to have text 'Название не длиннее 100 символов'
+E   Actual value: None
+E   Error: element(s) not found 
+E   Call log:
+E     - Expect "to_have_text" get_by_role("alert") with timeout 5000ms
+E     - waiting for get_by_role("alert")
+E   
+E   Aria snapshot:
+E   - main:
+E     - heading "Список задач" [level=1]
+E     - button "Выйти"
+E     - textbox "Новая задача":
+E       - /placeholder: Что нужно сделать?
+E     - button "Добавить"
+E     - group "Фильтр задач":
+E       - button "Все" [pressed]
+E       - button "Активные"
+E       - button "Выполненные"
+E     - list:
+E       - listitem:
+E         - 'checkbox "Выполнено: ааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааа"'
+E         - text: ааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааа
+E         - 'button "Удалить: ааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааа"': Удалить
+E     - paragraph: "Осталось: 1"
+=========================== short test summary info ============================
+FAILED tests/test_todos.py::test_boundaries[variant-1] - AssertionError: Loca...
+1 failed in 6.37s

@@ -1,0 +1,43 @@
+FE                                                                       [100%]
+==================================== ERRORS ====================================
+_________________________ ERROR at setup of test_fixed _________________________
+conftest.py:89: in authed_page
+    expect(Todos(p).empty).to_be_visible()
+E   AssertionError: Locator expected to be visible
+E   Actual value: hidden 
+E   Call log:
+E     - Expect "to_be_visible" get_by_text("Задач пока нет", exact=True) with timeout 5000ms
+E     - waiting for get_by_text("Задач пока нет", exact=True)
+E       14 × locator resolved to <p hidden="" id="empty">Задач пока нет</p>
+E          - unexpected value "hidden"
+E   
+E   Aria snapshot:
+E   - main:
+E     - heading "Список задач" [level=1]
+E     - button "Выйти"
+E     - textbox "Новая задача":
+E       - /placeholder: Что нужно сделать?
+E     - button "Добавить"
+E     - group "Фильтр задач":
+E       - button "Все" [pressed]
+E       - button "Активные"
+E       - button "Выполненные"
+E     - list:
+E       - listitem:
+E         - 'checkbox "Выполнено: Купить молоко"'
+E         - text: Купить молоко
+E         - 'button "Удалить: Купить молоко"': Удалить
+E     - paragraph: "Осталось: 1"
+=================================== FAILURES ===================================
+__________________________________ test_flaky __________________________________
+warmup/demo.py:9: in test_flaky
+    assert authed_page.get_by_test_id("todo-item").count() == 1
+E   assert 0 == 1
+E    +  where 0 = count()
+E    +    where count = <Locator frame=<Frame name= url='http://127.0.0.1:34465/'> selector='internal:testid=[data-testid="todo-item"s]'>.count
+E    +      where <Locator frame=<Frame name= url='http://127.0.0.1:34465/'> selector='internal:testid=[data-testid="todo-item"s]'> = get_by_test_id('todo-item')
+E    +        where get_by_test_id = <Page url='http://127.0.0.1:34465/'>.get_by_test_id
+=========================== short test summary info ============================
+FAILED warmup/demo.py::test_flaky - assert 0 == 1
+ERROR warmup/demo.py::test_fixed - AssertionError: Locator expected to be vis...
+1 failed, 1 error in 8.32s

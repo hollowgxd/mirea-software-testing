@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+cachedir: .pytest_cache
+rootdir: .
+collecting ... collected 21 items
+
+test_calculator.py::test_add[8-3-11] PASSED                              [  4%]
+test_calculator.py::test_add[0-0-0] PASSED                               [  9%]
+test_calculator.py::test_add[-2-1--1] PASSED                             [ 14%]
+test_calculator.py::test_add[-5--8--13] PASSED                           [ 19%]
+test_calculator.py::test_add[10000000000000000000000000000000000000000-10000000000000000000000000000000000000000-20000000000000000000000000000000000000000] PASSED [ 23%]
+test_calculator.py::test_add[0.1-0.2-0.3] PASSED                         [ 28%]
+test_calculator.py::test_subtract[4-9--5] PASSED                         [ 33%]
+test_calculator.py::test_subtract[7--2-9] PASSED                         [ 38%]
+test_calculator.py::test_subtract[0-0-0] PASSED                          [ 42%]
+test_calculator.py::test_subtract[3.4-0.2-3.2] PASSED                    [ 47%]
+test_calculator.py::test_multiply[3-4-12] PASSED                         [ 52%]
+test_calculator.py::test_multiply[-3--6-18] PASSED                       [ 57%]
+test_calculator.py::test_multiply[0-1000000000-0] PASSED                 [ 61%]
+test_calculator.py::test_multiply[-4-0.5--2] PASSED                      [ 66%]
+test_calculator.py::test_divide[9-3-3] PASSED                            [ 71%]
+test_calculator.py::test_divide[0-7-0] PASSED                            [ 76%]
+test_calculator.py::test_divide[-1-3--0.3333333333333333] PASSED         [ 80%]
+test_calculator.py::test_divide[0.9-0.3-3] PASSED                        [ 85%]
+test_calculator.py::test_zero[0] PASSED                                  [ 90%]
+test_calculator.py::test_zero[0.0] PASSED                                [ 95%]
+test_calculator.py::test_zero[-0.0] PASSED                               [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name            Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------
+calculator.py      11      0      2      0   100%
+-----------------------------------------------------------
+TOTAL              11      0      2      0   100%
+============================== 21 passed in 0.07s ==============================

@@ -1,0 +1,32 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+________________________________ test_complete _________________________________
+tests/test_todos.py:59: in test_complete
+    expect(ui.count(0)).to_be_visible()
+E   AssertionError: Locator expected to be visible
+E   Actual value: None
+E   Error: element(s) not found 
+E   Call log:
+E     - Expect "to_be_visible" get_by_text("Осталось: 0", exact=True) with timeout 5000ms
+E     - waiting for get_by_text("Осталось: 0", exact=True)
+E   
+E   Aria snapshot:
+E   - main:
+E     - heading "Список задач" [level=1]
+E     - button "Выйти"
+E     - textbox "Новая задача":
+E       - /placeholder: Что нужно сделать?
+E     - button "Добавить"
+E     - group "Фильтр задач":
+E       - button "Все" [pressed]
+E       - button "Активные"
+E       - button "Выполненные"
+E     - list:
+E       - listitem:
+E         - 'checkbox "Выполнено: Кофе" [checked]'
+E         - text: Кофе
+E         - 'button "Удалить: Кофе"': Удалить
+E     - paragraph: "Осталось: 1"
+=========================== short test summary info ============================
+FAILED tests/test_todos.py::test_complete - AssertionError: Locator expected ...
+1 failed in 6.69s

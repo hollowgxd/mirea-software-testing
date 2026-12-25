@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+cachedir: .pytest_cache
+rootdir: .
+collecting ... collected 12 items
+
+test_temperature_sensor.py::test_initial PASSED                          [  8%]
+test_temperature_sensor.py::test_change[-40] PASSED                      [ 16%]
+test_temperature_sensor.py::test_change[0] PASSED                        [ 25%]
+test_temperature_sensor.py::test_change[20.25] PASSED                    [ 33%]
+test_temperature_sensor.py::test_change[30] PASSED                       [ 41%]
+test_temperature_sensor.py::test_change[100] PASSED                      [ 50%]
+test_temperature_sensor.py::test_no_change PASSED                        [ 58%]
+test_temperature_sensor.py::test_many PASSED                             [ 66%]
+test_temperature_sensor.py::test_unsubscribe_twice_and_unknown PASSED    [ 75%]
+test_temperature_sensor.py::test_error_isolated PASSED                   [ 83%]
+test_temperature_sensor.py::test_duplicate_subscription PASSED           [ 91%]
+test_temperature_sensor.py::test_unsubscribe_during_notification PASSED  [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                    Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------
+temperature_sensor.py      25      0      8      0   100%
+-------------------------------------------------------------------
+TOTAL                      25      0      8      0   100%
+============================== 12 passed in 0.09s ==============================

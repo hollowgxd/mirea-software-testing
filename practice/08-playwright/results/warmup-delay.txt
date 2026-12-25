@@ -1,0 +1,13 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+__________________________________ test_flaky __________________________________
+warmup/demo.py:9: in test_flaky
+    assert authed_page.get_by_test_id("todo-item").count() == 1
+E   assert 0 == 1
+E    +  where 0 = count()
+E    +    where count = <Locator frame=<Frame name= url='http://127.0.0.1:39219/'> selector='internal:testid=[data-testid="todo-item"s]'>.count
+E    +      where <Locator frame=<Frame name= url='http://127.0.0.1:39219/'> selector='internal:testid=[data-testid="todo-item"s]'> = get_by_test_id('todo-item')
+E    +        where get_by_test_id = <Page url='http://127.0.0.1:39219/'>.get_by_test_id
+=========================== short test summary info ============================
+FAILED warmup/demo.py::test_flaky - assert 0 == 1
+1 failed in 2.15s

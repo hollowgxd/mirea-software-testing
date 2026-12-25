@@ -1,0 +1,14 @@
+********* Start testing of TestCalculator *********
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20260810), arch unknown
+PASS   : TestCalculator::initTestCase()
+PASS   : TestCalculator::addition()
+PASS   : TestCalculator::subtraction()
+PASS   : TestCalculator::multiplication()
+PASS   : TestCalculator::division(positive)
+PASS   : TestCalculator::division(zero)
+PASS   : TestCalculator::division(negative)
+PASS   : TestCalculator::division(fraction)
+PASS   : TestCalculator::divisionByZero()
+PASS   : TestCalculator::cleanupTestCase()
+Totals: 10 passed, 0 failed, 0 skipped, 0 blacklisted, 1ms
+********* Finished testing of TestCalculator *********
